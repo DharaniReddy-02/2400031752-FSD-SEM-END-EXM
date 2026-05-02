@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-configuration PUBLIC
+ "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+ "https://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- DRIVER -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+
+        <!-- DATABASE CONNECTION -->
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/fsadendexam</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Dharani@02</property>
+
+        <!-- HIBERNATE SETTINGS -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">true</property>
+
+        <!-- ENTITY CLASS -->
+        <mapping class="com.klef.fsad.exam.Invoice"/>
+
+    </session-factory>
+</hibernate-configuration>
